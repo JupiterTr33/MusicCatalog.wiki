@@ -35,3 +35,4 @@ Metaphorical Music - Nujabes
 DAMN. - Kendrick Lamar  
 IGOR - Tyler, The Creator  
 just friends - potsu  
+LSD and the Search for God - LSD and the Search for God  

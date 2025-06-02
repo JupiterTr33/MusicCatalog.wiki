@@ -1,10 +1,10 @@
 Here are my favorite albums. For Simplicity sake, I will count EPs as albums.   
-**Bold** is for my ones that stand above the rest
+**_This_** is for my ones that stand above the rest
 ***
 
-**Infinite granite - Deafheaven**  
-**The Cold Sun - Loathe**  
-**I Let It in and It Took Everything - Loathe**  
+**_Infinite granite - Deafheaven_**  
+**_The Cold Sun - Loathe_**  
+**_I Let It in and It Took Everything - Loathe_**  
 The Blurred Crusade - The Church  
 Standing Still In A Moving Scene - Hyakkei (百景)  
 ITEKOMA HITS - Otoboke Beaver  

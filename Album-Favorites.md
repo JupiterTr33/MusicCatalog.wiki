@@ -23,7 +23,7 @@ You Heat Me Up, You Cool Me Down - King Krule
 Why Couldn't You Have Just Died in the Spring - Strelitzia  
 Korn - Korn  
 Demo (1st/2nd/3rd) - SLEEPLESS  
-okurimono (おくりもの）- Hyakkei (百景)  
+**_Okurimono (おくりもの）- Hyakkei (百景)_**  
 Everything Seems Better Now - Vs Self  
 Maggot - Dazey and the Scouts  
 Hawaii: Part II - Miracle Musical  
@@ -36,3 +36,4 @@ DAMN. - Kendrick Lamar
 IGOR - Tyler, The Creator  
 just friends - potsu  
 LSD and the Search for God - LSD and the Search for God  
+haha - The Garden  
